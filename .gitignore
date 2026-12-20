@@ -1,0 +1,27 @@
+# Local/reference materials not for distribution
+examples/
+currentInkscape/
+
+# Extracted AppImage contents (reference only; not published)
+squashfs-root/
+*.AppImage
+appimage-build/
+
+# Internal notes (not part of the GitHub repo)
+PLAN.md
+
+# Build outputs
+/target/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Python bytecode from reference materials
+__pycache__/
+*.pyc
