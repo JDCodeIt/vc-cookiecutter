@@ -12,7 +12,7 @@ jobs:
   build:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7          # ← was @v4
 
       # --- Version check ---
       - name: Check version matches tag
@@ -39,10 +39,10 @@ jobs:
 
       # --- Upload to release ---
       - name: Upload artifact
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3   # ← was @v2
         with:
           tag_name: ${{ github.ref_name }}
           files: |
             target/wasm32-unknown-unknown/release/vc_cookiecutter.wasm
             source-${{ github.ref_name }}.tar.gz
-          draft: true
+          draft: true   
