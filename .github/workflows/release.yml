@@ -35,7 +35,7 @@ jobs:
 
       # --- Bundle source ---
       - name: Bundle source
-        run: tar -czf source-${{ github.ref_name }}.tar.gz --exclude='.git' .
+        run: tar -czf source-${{ github.ref_name }}.tar.gz --exclude='.git' --exclude='source-*.tar.gz' --exclude='target' .   
 
       # --- Upload to release ---
       - name: Upload artifact
